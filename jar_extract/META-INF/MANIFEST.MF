@@ -1,0 +1,13 @@
+Manifest-Version: 1.0
+Created-By: MNT v0.5.9
+MicroEdition-Configuration: CLDC-1.0
+MicroEdition-Profile: MIDP-1.0
+MIDlet-Name: Crash Bandicoot Nitro Kart
+MIDlet-Version: 4.0.9
+MIDlet-Vendor: [ANDREW-LVIV] / VGM
+MIDlet-Icon:  /i.png
+MIDlet-Data-Size: 5000
+MIDlet-1: Crash Bandicoot Nitro Kart,  /i.png, ZZ
+MIDlet-Delete-Confirm: More free games on andrew-lviv.net
+MIDlet-Description: Visit andrew-lviv.net for more games!
+MIDlet-Info-URL: http://andrew-lviv.net
